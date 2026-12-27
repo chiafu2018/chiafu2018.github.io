@@ -1,35 +1,164 @@
 <!DOCTYPE html>
-
+<html lang="zh-Hant">
 <head>
     <meta charset="utf-8">
-    <title>Jeff's Blog</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>林家甫 Jeff Lin | 個人履歷</title>
     <link rel="icon" type="image/x-icon" href="image/favicon.ico">
     <link rel="stylesheet" href="./css/index.css">
 
     <!-- Google advertisement -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1223013288426205"
-     crossorigin="anonymous"></script>    
+     crossorigin="anonymous"></script>
 </head>
 
 <body>
-    <header>
-        <h1 id="top" style="margin-top: 30px;"> 這是林家甫 </h1>
-        <nav class="nav-menu">
-            <a href="./chinese/sitemap.html"> 網站導覽 </a> | 
-            <a href="./chinese/aboutme.html"> 關於我 </a> | 
-            <a href="./chinese/education.html"> 學歷 </a> 
-        </nav>
+    <header class="site-header">
+        <div class="site-header-inner">
+            <a class="site-brand" href="#top">
+                <span class="site-brand-dot" aria-hidden="true"></span>
+                Jeff Lin
+            </a>
+            <nav class="site-nav" aria-label="履歷導覽">
+                <a href="#education">學歷</a>
+                <a href="#research">國外研究</a>
+                <a href="#skills">技能</a>
+            </nav>
+            <div class="lang-switch" aria-label="語言切換">
+                <span class="current-lang">中文</span>
+                <a href="indexen.html">EN</a>
+            </div>
+        </div>
     </header>
 
-    <div class="container">
-        <img src="image/profile.jpg" alt="Jeff's photo">
-        <div class="language-links">
-            <a href="indexen.html">English</a> | <a href="#top" onclick="window.alert('你已經在中文首頁了');" >中文</a>
-        </div>
-    </div>
+    <main id="top" class="resume-main">
+        <!-- Profile Header -->
+        <section class="resume-hero">
+            <img class="resume-avatar" src="image/profile.jpg" alt="林家甫 Jeff Lin">
+            <div class="resume-hero-content">
+                <span class="resume-role">資訊工程 · Computer Science</span>
+                <h1 class="resume-name">林家甫 Jeff Lin</h1>
+                <p class="resume-summary">
+                    國立陽明交通大學資訊工程學系，曾赴德國慕尼黑工業大學交換，並參與印度理工學院孟買分校及清華大學深圳國際研究生院暑期研究計畫。專注於軟體工程、平行運算與人工智慧應用，期望成為一位對世界有影響力的工程師。
+                </p>
+                <div class="resume-contact-row">
+                    <a class="contact-pill" href="https://github.com/chiafu2018" target="_blank" rel="noopener noreferrer">
+                        <img src="image/github.svg" alt="">
+                        GitHub
+                    </a>
+                    <a class="contact-pill" href="https://www.linkedin.com/in/jeff-lin-b18189280/" target="_blank" rel="noopener noreferrer">
+                        <img src="image/linkedin.svg" alt="">
+                        LinkedIn
+                    </a>
+                    <button type="button" class="contact-pill print-btn" onclick="window.print()">列印 / 存成 PDF</button>
+                </div>
+            </div>
+        </section>
 
-    <footer>
-        <p>&copy; 2024 Jeff Lin. All Rights Reserved.</p>
+        <!-- Education -->
+        <section id="education" class="resume-section">
+            <div class="section-header">
+                <h2>學歷</h2>
+                <span class="section-en">Education</span>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="item-top">
+                        <h3 class="item-title">
+                            <a href="https://www.nycu.edu.tw/nycu/ch/index" target="_blank" rel="noopener noreferrer">國立陽明交通大學 (NYCU)</a>
+                        </h3>
+                        <span class="item-meta">台灣 · 新竹</span>
+                    </div>
+                    <p class="item-subtitle">資訊工程學系 學士</p>
+                    <p class="item-desc">主修資訊工程，建立演算法、系統程式設計、軟體工程與人工智慧等核心基礎。</p>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="item-top">
+                        <h3 class="item-title">慕尼黑工業大學 (Technical University of Munich, TUM)</h3>
+                        <span class="item-meta">德國 · 慕尼黑</span>
+                    </div>
+                    <p class="item-subtitle">交換學生 (Exchange Student)</p>
+                    <p class="item-desc">
+                        修習平行程式設計（Parallel Programming）、軟體工程實作（Software Lab）與計算醫學的臨床應用（Clinical Applications of Computational Medicine）。
+                    </p>
+                    <a class="item-link" href="./chinese/exchange.html">查看交換修課紀錄 →</a>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="item-top">
+                        <h3 class="item-title">國立嘉義高級中學</h3>
+                        <span class="item-meta">台灣 · 嘉義</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Research & Summer Programs -->
+        <section id="research" class="resume-section">
+            <div class="section-header">
+                <h2>國外研究與暑期計畫</h2>
+                <span class="section-en">International Research</span>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="item-top">
+                        <h3 class="item-title">清華大學深圳國際研究生院 (Tsinghua SIGS)</h3>
+                        <span class="item-meta">2023.06 – 2023.07 · 深圳</span>
+                    </div>
+                    <p class="item-subtitle">暑期研究參訪計畫</p>
+                    <p class="item-desc">
+                        參與為期兩週的暑期學術交流，進行「可見光通訊（Visible Light Communication）應用於智慧醫療」之研究並完成期末發表，同時參訪多家深圳科技新創公司。
+                    </p>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="item-top">
+                        <h3 class="item-title">印度理工學院孟買分校 (IIT Bombay)</h3>
+                        <span class="item-meta">2023.06 · 孟買</span>
+                    </div>
+                    <p class="item-subtitle">暑期人工智慧與統計課程</p>
+                    <p class="item-desc">
+                        完成兩週密集課程，涵蓋基礎統計、機器學習、神經形態計算（Neuromorphic Computing）、模式辨識（Pattern Recognition）與脈衝神經網路（Spiking Neural Networks）。
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="resume-section">
+            <div class="section-header">
+                <h2>技能與領域</h2>
+                <span class="section-en">Skills</span>
+            </div>
+            <div class="skill-groups">
+                <div class="skill-group">
+                    <h3>程式與系統開發</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">C / C++</span>
+                        <span class="skill-tag">Parallel Computing</span>
+                        <span class="skill-tag">OpenMP</span>
+                        <span class="skill-tag">SIMD</span>
+                        <span class="skill-tag">MPI</span>
+                        <span class="skill-tag">GPU Programming</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>工程實務與研究領域</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git / GitLab</span>
+                        <span class="skill-tag">Unit Testing &amp; TDD</span>
+                        <span class="skill-tag">Build Systems</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Computer Vision</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-copy">&copy; 2026 Jeff Lin. All Rights Reserved.</p>
     </footer>
 </body>
 </html>
